@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lab 12</title>
+    <!-- Підключення JQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!-- Підключення скрипту -->
+    <script defer src="./script.js"></script>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h3>Рівень складності</h3>
+      <div class="difficulty-level-container">
+        <label>
+          <input type="radio" value="0" name="payment" />
+          Початковий
+        </label>
+
+        <label>
+          <input type="radio" value="1" name="payment" />
+          Середній
+        </label>
+
+        <label>
+          <input type="radio" value="2" name="payment" />
+          Високий
+        </label>
+      </div>
+
+      <div class="word-container">
+        <div class="english-word"></div>
+        <p class="user-answer"></p>
+        <p class="correct-answer"></p>
+      </div>
+      <div class="word-slider">
+        <button class="prev-word-btn">Назад</button>
+        <b class="current-word-number"></b>
+        <button class="next-word-btn">Вперед</button>
+      </div>
+      <input type="text" class="input-for-answer" />
+      <div class="statistics-container">
+        <h2 class="statistics-header">Статистика</h2>
+        <div class="statistics">
+          <div class="right">
+            <h3>Вірно</h3>
+            <p></p>
+          </div>
+          <div class="wrong">
+            <h3>Невірно</h3>
+            <p></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
